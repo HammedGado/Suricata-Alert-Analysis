@@ -89,28 +89,28 @@ Suricata-Alert-Analysis/
 
 ### Suricata Alert Summary
 
-*Insert:* `Screenshots/05-alert-summary.png`
+![Suricata Alert Summary](Screenshots/05-alert-summary.png)
 
 ---
 
 ### DNS Investigation
 
-*Insert:* `Screenshots/02-dns-query.png`
+![DNS Query](Screenshots/02-dns-query.png) 
 
-*Insert:* `Screenshots/03-dns-response.png`
+![DNS Response](Screenshots/03-dns-response.png)
 
 ---
 
 ### TLS Investigation
 
-*Insert:* `Screenshots/04-tls-sni.png`
+![TLS SNI Investigation](Screenshots/04-tls-sni.png)
 
 ---
 
 ## Documentation
 
-* **Incident Report:** `Incident-Report.md`
-* **Indicators of Compromise:** `IOC-List.md`
+* **Incident Report:** [Incident-Report.md](Incident-Report.md)
+* **Indicators of Compromise:** [IOC-List.md](IOC-List.md)
 
 ---
 
